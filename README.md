@@ -1,4 +1,7 @@
-<p><img src="brand/riff.svg" alt="Riff" height="72"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/riff-dark.svg">
+  <img src="brand/riff.svg" alt="Riff" height="72">
+</picture>
 
 **Your data, as a report people want to read.** Say what you found, add your charts, and get a designed PDF.
 
