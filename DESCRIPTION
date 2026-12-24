@@ -1,0 +1,18 @@
+Package: riff
+Title: Turn Data into a Report Worth Reading
+Version: 0.1.0
+Authors@R: person("Sami", "Kirberg", email = "skirberg@users.noreply.github.com", role = c("aut", "cre"))
+Description: Write what you found, add your charts, and save a designed PDF
+    report with a cover drawn from your own data, numbered exhibits, sources
+    and page furniture. No 'LaTeX' needed.
+License: MIT + file LICENSE
+URL: https://github.com/skirberg/riff
+BugReports: https://github.com/skirberg/riff/issues
+SystemRequirements: Typst (>= 0.14), which comes with RStudio and Quarto
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: ggplot2 (>= 3.5.0), grDevices, jsonlite, stats, svglite, systemfonts, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.2
+Roxygen: list(markdown = TRUE)
