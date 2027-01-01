@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: '29 9 * * 5' # weekly, so a new ggplot2 or R is caught without a commit
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:

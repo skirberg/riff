@@ -1,0 +1,12 @@
+# Updates wait until a release is 7 days old, so a bad one has time to be pulled first. Security fixes never wait.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
